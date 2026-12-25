@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Professional Website</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f0ff;
+    color: #333;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #4b0082, #ff1493);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    animation: fadeIn 2s;
+}
+
+header p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background: #ffcc00;
+    color: #222;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.4s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.1);
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #191970;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+/* HERO IMAGE */
+
+.hero {
+    height: 350px;
+    background:
+    linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 38px;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #4b0082;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* SERVICE CARDS */
+
+.services {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 10px 30px rgba(128,0,128,0.3);
+}
+
+.card h3 {
+    color: #ff1493;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: linear-gradient(135deg, #191970, #4b0082);
+    color: white;
+}
+
+.contact h2 {
+    color: #ffcc00;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #111;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 15px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My Website</h1>
+    <p>Creative Ideas | Modern Design | Digital Services</p>
+    <a href="#services" class="btn">Explore Services</a>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+    <h2>Welcome to My Digital World</h2>
+</div>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Welcome to my website.
+        We provide creative digital services
+        and modern solutions for everyone.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <p>Explore our digital services</p>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>🌐 Website Design</h3>
+            <p>Beautiful and modern website creation.</p>
+        </div>
+
+        <div class="card">
+            <h3>📄 Online Services</h3>
+            <p>Digital documentation and online assistance.</p>
+        </div>
+
+        <div class="card">
+            <h3>📱 QR Code Design</h3>
+            <p>Creative QR codes for business and personal use.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 Graphic Design</h3>
+            <p>Visiting cards, logos and creative designs.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Have a project or need a service?</p>
+    <p>We are happy to help you!</p>
+
+    <a href="https://wa.me/919876543210"
+       class="whatsapp"
+       target="_blank">
+       Chat on WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>Copyright &copy; 2026 My Website</p>
+    <p>Designed with ❤️</p>
+</footer>
+
+</body>
+</html>
